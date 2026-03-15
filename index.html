@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PataFeliz PetShop — Banho, tosa, veterinário e muito amor para o seu pet em Rio de Janeiro." />
+  <meta name="keywords" content="petshop, banho e tosa, veterinário, pet, cão, gato, Rio de Janeiro" />
+  <meta property="og:title" content="PataFeliz PetShop" />
+  <meta property="og:description" content="Cuidado especializado para o seu melhor amigo." />
+  <title>PataFeliz PetShop – Cuidado & Amor para o Seu Pet</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <div class="nav-logo-icon"><i class="fas fa-paw"></i></div>
+      <div class="nav-logo-text">PataFeliz<span>Pet Shop & Veterinário</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a href="https://wa.me/5521999999999" class="nav-cta" target="_blank">
+      <i class="fab fa-whatsapp"></i> Agendar
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#sobre" onclick="closeMobile()">Sobre</a>
+    <a href="#servicos" onclick="closeMobile()">Serviços</a>
+    <a href="#diferenciais" onclick="closeMobile()">Diferenciais</a>
+    <a href="#depoimentos" onclick="closeMobile()">Depoimentos</a>
+    <a href="#contato" onclick="closeMobile()">Contato</a>
+    <a href="https://wa.me/5521999999999" target="_blank" style="color: #25d366;">
+      <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+    </a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div style="position:relative; z-index:1; display:flex; flex-direction:column; align-items:center;">
+      <div class="hero-badge reveal"><i class="fas fa-star"></i> Referência em cuidado animal no Rio de Janeiro</div>
+      <h1 class="hero-h1 reveal">Seu pet merece o <em>melhor cuidado</em><br>com muito amor.</h1>
+      <p class="hero-sub reveal">Banho, tosa, consultas veterinárias e produtos premium — tudo em um só lugar, com a atenção que seu melhor amigo merece.</p>
+      <div class="hero-btns reveal">
+        <a href="https://wa.me/5521999999999" class="btn-primary" target="_blank">
+          <i class="fab fa-whatsapp"></i> Agendar pelo WhatsApp
+        </a>
+        <a href="#servicos" class="btn-outline">
+          <i class="fas fa-arrow-down"></i> Ver Serviços
+        </a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="stat-num">2.400+</span><span class="stat-label">Pets atendidos</span></div>
+        <div class="stat"><span class="stat-num">10</span><span class="stat-label">Anos de experiência</span></div>
+        <div class="stat"><span class="stat-num">4.9★</span><span class="stat-label">Avaliação média</span></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Amor garantido</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-img-wrap reveal-left">
+          <img
+            src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=800&q=80"
+            alt="Veterinária cuidando de cachorro com carinho"
+            class="sobre-img"
+          />
+          <div class="sobre-badge">
+            <span class="num">10</span>
+            <span class="lbl">Anos de<br>Excelência</span>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="section-tag">Nossa História</div>
+          <h2 class="section-title">Cuidado especializado,<br>tratado como família.</h2>
+          <p class="section-sub">A PataFeliz nasceu da paixão por animais e do desejo de oferecer um atendimento veterinário e de estética pet que vai além do básico. Nossa equipe é formada por profissionais apaixonados, treinados para tratar cada animal com máxima dedicação.</p>
+          <ul class="sobre-checks">
+            <li><i class="fas fa-check"></i> Médicos veterinários com especialização</li>
+            <li><i class="fas fa-check"></i> Ambiente climatizado e esterilizado</li>
+            <li><i class="fas fa-check"></i> Produtos hipoalergênicos e naturais</li>
+            <li><i class="fas fa-check"></i> Acompanhamento em tempo real pelo WhatsApp</li>
+            <li><i class="fas fa-check"></i> Estacionamento gratuito e fácil acesso</li>
+          </ul>
+          <a href="#contato" class="btn-sage" style="margin-top:2.2rem; display:inline-flex; align-items:center; gap:.6rem;">
+            <i class="fas fa-map-marker-alt"></i> Ver endereço
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVIÇOS ===== -->
+  <section id="servicos">
+    <div class="container">
+      <div style="text-align:center;" class="reveal">
+        <div class="section-tag">O Que Oferecemos</div>
+        <h2 class="section-title">Nossos Serviços</h2>
+        <p class="section-sub" style="margin: 0 auto;">Soluções completas para o bem-estar, saúde e beleza do seu pet.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-shower"></i></div>
+          <div class="service-title">Banho &amp; Tosa</div>
+          <p class="service-desc">Banho com produtos naturais, secagem e escovação profissional. Seu pet sai cheiroso e feliz!</p>
+          <div class="service-price">A partir de R$ 60,00</div>
+        </div>
+        <div class="service-card reveal" style="transition-delay:.1s">
+          <div class="service-icon"><i class="fas fa-stethoscope"></i></div>
+          <div class="service-title">Consulta Veterinária</div>
+          <p class="service-desc">Equipe veterinária qualificada para consultas de rotina, diagnósticos e emergências.</p>
+          <div class="service-price">A partir de R$ 120,00</div>
+        </div>
+        <div class="service-card reveal" style="transition-delay:.2s">
+          <div class="service-icon"><i class="fas fa-syringe"></i></div>
+          <div class="service-title">Vacinação</div>
+          <p class="service-desc">Calendário vacinal completo para cães e gatos, com carteirinha atualizada e lembretes automáticos.</p>
+          <div class="service-price">A partir de R$ 80,00</div>
+        </div>
+        <div class="service-card reveal" style="transition-delay:.3s">
+          <div class="service-icon"><i class="fas fa-scissors"></i></div>
+          <div class="service-title">Estética Pet</div>
+          <p class="service-desc">Cortes específicos por raça, pintura pet-safe, acessórios e muito mimo para seu companheiro.</p>
+          <div class="service-price">A partir de R$ 90,00</div>
+        </div>
+        <div class="service-card reveal" style="transition-delay:.1s">
+          <div class="service-icon"><i class="fas fa-tooth"></i></div>
+          <div class="service-title">Limpeza Dental</div>
+          <p class="service-desc">Higiene bucal profissional para prevenir doenças gengivais e manter o hálito fresco.</p>
+          <div class="service-price">A partir de R$ 150,00</div>
+        </div>
+        <div class="service-card reveal" style="transition-delay:.2s">
+          <div class="service-icon"><i class="fas fa-hotel"></i></div>
+          <div class="service-title">Hotel Pet</div>
+          <p class="service-desc">Hospedagem confortável com monitoramento 24h, alimentação especial e muito carinho.</p>
+          <div class="service-price">A partir de R$ 80/noite</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DIFERENCIAIS ===== -->
+  <section id="diferenciais">
+    <div class="container">
+      <div style="text-align:center;" class="reveal">
+        <div class="section-tag">Por que nos escolher</div>
+        <h2 class="section-title">Nossos Diferenciais</h2>
+      </div>
+      <div class="diff-grid">
+        <div class="diff-item reveal">
+          <div class="diff-icon-wrap"><i class="fas fa-shield-heart"></i></div>
+          <div class="diff-title">Segurança Garantida</div>
+          <p class="diff-desc">Ambiente seguro, limpo e controlado. Câmeras em todos os ambientes.</p>
+        </div>
+        <div class="diff-item reveal" style="transition-delay:.1s">
+          <div class="diff-icon-wrap"><i class="fas fa-user-doctor"></i></div>
+          <div class="diff-title">Equipe Especializada</div>
+          <p class="diff-desc">Todos os profissionais possuem formação e atualização constante na área pet.</p>
+        </div>
+        <div class="diff-item reveal" style="transition-delay:.2s">
+          <div class="diff-icon-wrap"><i class="fas fa-clock"></i></div>
+          <div class="diff-title">Atendimento Rápido</div>
+          <p class="diff-desc">Agendamento online e atendimento pontual, sem esperas desnecessárias.</p>
+        </div>
+        <div class="diff-item reveal" style="transition-delay:.3s">
+          <div class="diff-icon-wrap"><i class="fas fa-leaf"></i></div>
+          <div class="diff-title">Produtos Naturais</div>
+          <p class="diff-desc">Shampoos e cosméticos hipoalergênicos e livres de substâncias agressivas.</p>
+        </div>
+        <div class="diff-item reveal" style="transition-delay:.4s">
+          <div class="diff-icon-wrap"><i class="fas fa-medal"></i></div>
+          <div class="diff-title">Qualidade Comprovada</div>
+          <p class="diff-desc">Mais de 10 anos de excelência e avaliação 4.9 estrelas no Google.</p>
+        </div>
+        <div class="diff-item reveal" style="transition-delay:.5s">
+          <div class="diff-icon-wrap"><i class="fas fa-comments"></i></div>
+          <div class="diff-title">Suporte Pós-Atendimento</div>
+          <p class="diff-desc">Tiramos dúvidas via WhatsApp após cada serviço sem custo adicional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DEPOIMENTOS ===== -->
+  <section id="depoimentos">
+    <div class="container">
+      <div style="text-align:center;" class="reveal">
+        <div class="section-tag">Quem já viveu a experiência</div>
+        <h2 class="section-title">Depoimentos</h2>
+        <p class="section-sub" style="margin: 0 auto; color: rgba(255,255,255,.7);">A aprovação de quem mais importa — tutores apaixonados como você.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Levei meu Golden Retriever pela primeira vez e fiquei encantada! O atendimento foi incrível, os profissionais são super carinhosos e ele voltou para casa cheirando a paraíso. Super indico!"</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/100?img=47" alt="Foto de Ana Paula" class="testimonial-avatar" />
+            <div>
+              <div class="testimonial-name">Ana Paula Ferreira</div>
+              <div class="testimonial-meta">Tutora do Max 🐾</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" style="transition-delay:.1s">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Minha gata é muito assustada, mas na PataFeliz ela ficou tranquila! O veterinário foi paciente e gentil demais. Agora é nossa clínica oficial. Nota mil!"</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/100?img=32" alt="Foto de Carla" class="testimonial-avatar" />
+            <div>
+              <div class="testimonial-name">Carla Mendonça</div>
+              <div class="testimonial-meta">Tutora da Mimi 🐱</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" style="transition-delay:.2s">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Hotel pet de altíssima qualidade! Deixei meus dois cães por 5 dias e recebi fotos e atualizações pelo WhatsApp todo dia. Eles voltaram felizes e bem cuidados. Recomendo demais!"</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/100?img=12" alt="Foto de Roberto" class="testimonial-avatar" />
+            <div>
+              <div class="testimonial-name">Roberto Silva</div>
+              <div class="testimonial-meta">Tutor do Thor e Bravo 🐕🐕</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" style="transition-delay:.3s">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"A tosa do meu Shih Tzu ficou impecável! A equipe é super dedicada e o ambiente é muito limpo. O preço é justo pelo nível de serviço. Já sou cliente fiel há 3 anos!"</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/100?img=25" alt="Foto de Juliana" class="testimonial-avatar" />
+            <div>
+              <div class="testimonial-name">Juliana Oliveira</div>
+              <div class="testimonial-meta">Tutora do Bolinha ✂️</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section id="cta">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <span class="cta-emoji">🐾</span>
+        <div class="section-tag" style="justify-content:center;">Agende agora</div>
+        <h2 class="section-title">Pronto para cuidar do seu pet com quem realmente ama os animais?</h2>
+        <p class="section-sub" style="margin: 1rem auto 0;">Entre em contato agora e receba atendimento personalizado. Estamos a apenas uma mensagem de distância!</p>
+        <div class="cta-btns" style="margin-top:2.5rem;">
+          <a href="https://wa.me/5521999999999" class="btn-green" target="_blank">
+            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+          </a>
+          <a href="tel:+5521999999999" class="btn-sage">
+            <i class="fas fa-phone"></i> Ligar Agora
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section id="contato">
+    <div class="container">
+      <div class="contato-grid">
+        <div class="reveal-left">
+          <div class="section-tag">Onde Estamos</div>
+          <h2 class="section-title">Venha nos visitar</h2>
+          <p class="section-sub">Estamos no coração do Rio de Janeiro, prontos para receber você e seu pet.</p>
+          <div class="contato-info">
+            <div class="contato-item">
+              <div class="contato-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <div class="contato-item-label">Endereço</div>
+                <div class="contato-item-val">Rua das Flores, 142 – Botafogo<br>Rio de Janeiro – RJ, CEP 22250-040</div>
+              </div>
+            </div>
+            <div class="contato-item">
+              <div class="contato-item-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <div class="contato-item-label">Telefone</div>
+                <div class="contato-item-val"><a href="tel:+5521999999999">(21) 99999-9999</a></div>
+              </div>
+            </div>
+            <div class="contato-item">
+              <div class="contato-item-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <div class="contato-item-label">WhatsApp</div>
+                <div class="contato-item-val"><a href="https://wa.me/5521999999999" target="_blank">(21) 99999-9999</a></div>
+              </div>
+            </div>
+            <div class="contato-item">
+              <div class="contato-item-icon"><i class="fab fa-instagram"></i></div>
+              <div>
+                <div class="contato-item-label">Instagram</div>
+                <div class="contato-item-val"><a href="https://instagram.com/patafelizrj" target="_blank">@patafelizrj</a></div>
+              </div>
+            </div>
+            <div class="contato-item">
+              <div class="contato-item-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <div class="contato-item-label">Horário de Funcionamento</div>
+                <div class="contato-item-val">
+                  Seg–Sex: 08h às 19h<br>
+                  Sábado: 08h às 17h<br>
+                  Domingo: 09h às 13h
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.6069506768766!2d-43.18191368503657!3d-22.947037785021024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997fbaee5f25e9%3A0xb1c02c39d6d4e86e!2sBotafogo%2C%20Rio%20de%20Janeiro%20-%20State%20of%20Rio%20de%20Janeiro!5e0!3m2!1sen!2sbr!4v1699900000000!5m2!1sen!2sbr"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localização PataFeliz PetShop"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" style="text-decoration:none; display:inline-flex;">
+            <div class="nav-logo-icon"><i class="fas fa-paw"></i></div>
+            <div class="nav-logo-text" style="color:#fff;">PataFeliz<span style="color:var(--sage-light)">Pet Shop & Veterinário</span></div>
+          </a>
+          <p class="footer-desc">Cuidado especializado, carinho verdadeiro. Seu pet é família — e família merece o melhor.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Serviços</h4>
+          <ul class="footer-links">
+            <li><a href="#servicos">Banho &amp; Tosa</a></li>
+            <li><a href="#servicos">Consulta Veterinária</a></li>
+            <li><a href="#servicos">Vacinação</a></li>
+            <li><a href="#servicos">Estética Pet</a></li>
+            <li><a href="#servicos">Hotel Pet</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+5521999999999">(21) 99999-9999</a></li>
+            <li><a href="https://wa.me/5521999999999" target="_blank">WhatsApp</a></li>
+            <li><a href="#">Botafogo, Rio de Janeiro</a></li>
+            <li><a href="mailto:contato@patafeliz.com.br">contato@patafeliz.com.br</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 PataFeliz PetShop. Todos os direitos reservados.</span>
+        <span>Feito com 🐾 para quem ama pets</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLOAT ===== -->
+  <a href="https://wa.me/5521999999999" class="wa-float" target="_blank" aria-label="Falar no WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
